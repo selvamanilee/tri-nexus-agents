@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1240" viewBox="0 0 1280 1240" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#64708a"/></marker>
+    <marker id="arb" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f5fd6"/></marker>
+    <marker id="arg" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f9d5c"/></marker>
+    <style>
+      text { fill:#1f2a44; }
+      .t { fill:#0f1c3f; } .m { fill:#64708a; } .hd { font-weight:700; }
+      .code { font-family:'Cascadia Code', Consolas, monospace; fill:#64708a; }
+      .lane { font-weight:700; fill:#9aa6bd; letter-spacing:0.12em; }
+      .box { fill:#ffffff; stroke:#d3dae6; stroke-width:1.5; }
+      .edge { stroke:#64708a; stroke-width:1.6; fill:none; }
+    </style>
+  </defs>
+  <rect width="1280" height="1240" fill="#f5f7fb"/>
+
+  <!-- Header -->
+  <text x="40" y="44" class="t" font-size="26" font-weight="700">Development &amp; Delivery Agent — Complete Project Workflow</text>
+  <text x="40" y="70" class="m" font-size="13.5">Next.js 16 (App Router) · Vercel AI SDK · Google Gemini   |   a team of agents builds each deliverable one at a time, with your feedback</text>
+
+  <!-- Phase 1 -->
+  <rect x="40" y="92" width="1200" height="52" rx="10" class="box"/>
+  <text x="640" y="116" text-anchor="middle" class="t hd" font-size="14.5">Browser — Next.js App</text>
+  <text x="640" y="134" text-anchor="middle" class="code" font-size="11">app/page.tsx renders the top-bar menu · app/components/AppBar.tsx</text>
+  <path class="edge" d="M330,144 L330,182" marker-end="url(#ar)"/>
+  <path class="edge" d="M950,144 L950,182" marker-end="url(#ar)"/>
+
+  <!-- Phase 2 tabs: LEFT highlighted -->
+  <rect x="40" y="184" width="580" height="78" rx="10" fill="#fff8ec" stroke="#e6b35c" stroke-width="2"/>
+  <text x="60" y="210" class="t hd" font-size="14">◆ Development &amp; Delivery Agent</text>
+  <text x="60" y="230" fill="#9a6200" font-size="12">14 deliverable agents · approve / feedback per step</text>
+  <text x="60" y="250" class="code" font-size="10.5" fill="#9a6200">app/page.tsx (Home)</text>
+
+  <rect x="660" y="184" width="580" height="78" rx="10" class="box"/>
+  <text x="680" y="210" class="t hd" font-size="14">Cyber Security Agent</text>
+  <text x="680" y="230" class="m" font-size="12">Autonomous quality &amp; security validation</text>
+  <text x="680" y="250" class="code" font-size="10.5">app/components/SecurityAgent.tsx (separate flow)</text>
+  <path class="edge" d="M330,262 L330,300" marker-end="url(#ar)"/>
+
+  <!-- Phase 3 start screen -->
+  <rect x="40" y="302" width="1200" height="96" rx="10" class="box"/>
+  <text x="60" y="326" class="t hd" font-size="14">Start screen — describe your request</text>
+  <text x="60" y="350" class="t" font-size="12">Input: Single description or Structured brief (idea · requirements/stories · enterprise standards)</text>
+  <text x="700" y="350" class="t" font-size="12">Mode: Auto-detect · Project deliverables · Quick answer</text>
+  <text x="60" y="374" class="t" font-size="12">Pick deliverables: 14 agents in 2 groups</text>
+  <text x="420" y="374" class="m" font-size="12">+ attach documents</text>
+  <text x="600" y="374" class="code" font-size="10.5">/api/extract (PDF · DOCX · XLSX · TXT)</text>
+  <path class="edge" d="M640,398 L640,430" marker-end="url(#ar)"/>
+
+  <!-- Router -->
+  <rect x="340" y="432" width="600" height="48" rx="10" fill="#eef3fb" stroke="#d3dae6" stroke-width="1.4"/>
+  <text x="640" y="455" text-anchor="middle" class="t hd" font-size="13">Router — Auto-detect classifies the request</text>
+  <text x="640" y="471" text-anchor="middle" class="code" font-size="10.5">/api/intent  →  deliverables  |  generic</text>
+
+  <!-- branch to quick answer (left) -->
+  <path class="edge" d="M340,456 L150,456 L150,500" marker-end="url(#ar)"/>
+  <text x="196" y="448" class="m" font-size="10.5">generic</text>
+  <rect x="40" y="502" width="360" height="86" rx="10" class="box"/>
+  <text x="60" y="526" class="t hd" font-size="13">Quick answer</text>
+  <text x="60" y="547" class="m" font-size="11.5">A single Markdown answer for any</text>
+  <text x="60" y="563" class="m" font-size="11.5">non-project question.</text>
+  <text x="60" y="581" class="code" font-size="10.5">/api/ask → Gemini → download Word/PPT</text>
+
+  <!-- branch to pipeline (down) -->
+  <path class="edge" d="M800,480 L800,520" marker-end="url(#ar)"/>
+  <text x="812" y="504" class="m" font-size="10.5">deliverables / structured brief</text>
+
+  <!-- Pipeline ribbon: 14 agents, 2 groups -->
+  <rect x="440" y="522" width="800" height="118" rx="10" fill="#eef3fb" stroke="#d3dae6" stroke-width="1.2"/>
+  <text x="456" y="543" class="t hd" font-size="12">Pipeline — selected agents run in order, one at a time</text>
+  <g font-size="9.5" text-anchor="middle">
+    <text x="456" y="563" text-anchor="start" class="m hd" font-size="10">Architecture &amp; Design</text>
+    <rect x="456" y="568" width="104" height="24" rx="6" class="box"/><text x="508" y="584" class="t">1 Requirements</text>
+    <rect x="566" y="568" width="104" height="24" rx="6" class="box"/><text x="618" y="584" class="t">2 Tech Stack</text>
+    <rect x="676" y="568" width="104" height="24" rx="6" class="box"/><text x="728" y="584" class="t">3 HLD/LLD</text>
+    <rect x="786" y="568" width="104" height="24" rx="6" class="box"/><text x="838" y="584" class="t">4 DB Schema</text>
+    <rect x="896" y="568" width="104" height="24" rx="6" class="box"/><text x="948" y="584" class="t">5 API Spec</text>
+    <rect x="1006" y="568" width="104" height="24" rx="6" class="box"/><text x="1058" y="584" class="t">6 Deployment</text>
+    <rect x="1116" y="568" width="104" height="24" rx="6" class="box"/><text x="1168" y="584" class="t">7 ADR</text>
+
+    <text x="456" y="609" text-anchor="start" class="m hd" font-size="10">Delivery Planning</text>
+    <rect x="456" y="612" width="104" height="24" rx="6" class="box"/><text x="508" y="628" class="t">8 WBS</text>
+    <rect x="566" y="612" width="104" height="24" rx="6" class="box"/><text x="618" y="628" class="t">9 Epics</text>
+    <rect x="676" y="612" width="104" height="24" rx="6" class="box"/><text x="728" y="628" class="t">10 Sprint</text>
+    <rect x="786" y="612" width="104" height="24" rx="6" class="box"/><text x="838" y="628" class="t">11 Risk</text>
+    <rect x="896" y="612" width="104" height="24" rx="6" class="box"/><text x="948" y="628" class="t">12 Testing</text>
+    <rect x="1006" y="612" width="104" height="24" rx="6" class="box"/><text x="1058" y="628" class="t">13 Roadmap</text>
+    <rect x="1116" y="612" width="104" height="24" rx="6" class="box"/><text x="1168" y="628" class="t">14 Docs</text>
+  </g>
+  <path class="edge" d="M640,640 L640,672" marker-end="url(#ar)"/>
+  <text x="652" y="662" class="m" font-size="11">each deliverable executes the same request cycle ↓</text>
+
+  <!-- Per-agent cycle with lanes -->
+  <rect x="40" y="674" width="1200" height="322" rx="12" fill="#fbfcfe" stroke="#c7d2e4" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="60" y="698" class="t hd" font-size="13.5">Inside each step — the request cycle (identical for all deliverable agents)</text>
+
+  <rect x="56" y="712" width="1168" height="70" rx="8" fill="#eef3fb"/>
+  <rect x="56" y="790" width="1168" height="118" rx="8" fill="#f1effa"/>
+  <rect x="56" y="916" width="1168" height="64" rx="8" fill="#e6f5ec"/>
+  <text x="70" y="732" class="lane" font-size="10.5">CLIENT · BROWSER</text>
+  <text x="830" y="810" text-anchor="middle" class="lane" font-size="10.5">SERVER · NEXT.JS API ROUTES + LIB</text>
+  <text x="70" y="936" class="lane" font-size="10.5">EXTERNAL</text>
+
+  <rect x="80" y="738" width="250" height="38" rx="8" class="box"/>
+  <text x="205" y="756" text-anchor="middle" class="t hd" font-size="12">page.tsx (Home)</text>
+  <text x="205" y="771" text-anchor="middle" class="code" font-size="10">pipeline UI · feedback</text>
+
+  <rect x="930" y="738" width="270" height="38" rx="8" class="box"/>
+  <text x="1065" y="756" text-anchor="middle" class="t hd" font-size="12">Markdown.tsx</text>
+  <text x="1065" y="771" text-anchor="middle" class="code" font-size="10">section cards · tables · Mermaid</text>
+
+  <rect x="80" y="816" width="250" height="78" rx="8" class="box"/>
+  <text x="205" y="842" text-anchor="middle" class="t hd" font-size="12">app/api/deliverable</text>
+  <text x="205" y="858" text-anchor="middle" class="code" font-size="10">route.ts</text>
+  <text x="205" y="878" text-anchor="middle" class="m" font-size="10.5">builds system + prompt</text>
+
+  <rect x="430" y="816" width="300" height="36" rx="8" class="box"/>
+  <text x="446" y="833" class="t hd" font-size="11.5">lib/deliverables.ts</text>
+  <text x="446" y="847" class="code" font-size="9.5">agent role · section spec · output rules</text>
+
+  <rect x="430" y="858" width="300" height="36" rx="8" class="box"/>
+  <text x="446" y="875" class="t hd" font-size="11.5">lib/context.ts</text>
+  <text x="446" y="889" class="code" font-size="9.5">attachments + prior approved deliverables</text>
+
+  <rect x="930" y="824" width="270" height="62" rx="8" class="box"/>
+  <text x="1065" y="848" text-anchor="middle" class="t hd" font-size="12">lib/llm.ts</text>
+  <text x="1065" y="865" text-anchor="middle" class="code" font-size="10">streamWithFallback()</text>
+  <text x="1065" y="880" text-anchor="middle" class="m" font-size="10">retries next model on 429 / 503</text>
+
+  <rect x="930" y="936" width="270" height="36" rx="8" fill="#fff" stroke="#9ccfae" stroke-width="1.6"/>
+  <text x="1065" y="953" text-anchor="middle" class="t hd" font-size="12">Google Gemini</text>
+  <text x="1065" y="967" text-anchor="middle" class="code" font-size="9.5">3.8-flash → 3.6-flash → 3.5-flash-lite</text>
+
+  <path class="edgeb" d="M205,776 L205,816" marker-end="url(#arb)"/>
+  <text x="214" y="802" fill="#1f5fd6" font-size="10.5" font-weight="700">(1) POST /api/deliverable (streamed)</text>
+  <path class="edge" d="M330,842 L430,836" marker-end="url(#ar)"/>
+  <path class="edge" d="M330,857 L430,874" marker-end="url(#ar)"/>
+  <path class="edge" d="M730,854 L930,854" marker-end="url(#ar)"/>
+  <text x="762" y="848" class="m" font-size="10.5">assembled prompt →</text>
+  <path class="edge" d="M1065,886 L1065,936" marker-end="url(#ar)"/>
+  <path class="edgeb" d="M1085,936 L1085,886" marker-end="url(#arb)"/>
+  <text x="1095" y="914" fill="#1f5fd6" font-size="10" font-weight="700">(2) stream</text>
+  <path class="edgeb" d="M1065,824 L1065,776" marker-end="url(#arb)"/>
+  <text x="1075" y="804" fill="#1f5fd6" font-size="10.5" font-weight="700">Markdown tokens</text>
+  <path stroke="#1f9d5c" stroke-width="1.8" fill="none" d="M930,757 L330,757" marker-end="url(#arg)"/>
+  <text x="420" y="750" fill="#1f9d5c" font-size="11" font-weight="700">(3) you review → Approve &amp; next  (or Update with feedback · Skip · Regenerate)</text>
+
+  <!-- Outputs -->
+  <path class="edge" d="M640,996 L640,1028" marker-end="url(#ar)"/>
+  <rect x="40" y="1030" width="470" height="66" rx="10" class="box"/>
+  <text x="60" y="1056" class="t hd" font-size="13">All selected deliverables approved</text>
+  <text x="60" y="1078" class="m" font-size="11.5">a consistent, cross-referenced deliverable pack</text>
+
+  <path class="edge" d="M510,1063 L556,1063" marker-end="url(#ar)"/>
+  <rect x="558" y="1030" width="320" height="66" rx="10" class="box"/>
+  <text x="578" y="1056" class="t hd" font-size="13">Download — per item or full pack</text>
+  <text x="578" y="1078" class="code" font-size="10.5">/api/export → lib/exporters.ts</text>
+
+  <path class="edge" d="M878,1063 L924,1063" marker-end="url(#ar)"/>
+  <rect x="926" y="1030" width="314" height="66" rx="10" fill="#f7f9fc" stroke="#d3dae6" stroke-width="1.5"/>
+  <text x="1083" y="1056" text-anchor="middle" class="t hd" font-size="13">Word · Excel · PowerPoint</text>
+  <text x="1083" y="1078" text-anchor="middle" class="code" font-size="11">.docx   .xlsx   .pptx</text>
+
+  <rect x="40" y="1108" width="1200" height="34" rx="8" fill="#eef3fb" stroke="#d3dae6" stroke-width="1"/>
+  <text x="60" y="1130" class="m" font-size="11.5">↻ Every project and deliverable is saved to the browser's <tspan class="code" font-size="11">localStorage</tspan> and listed under “Your projects” — a refresh does not lose work. No server database.</text>
+
+  <text x="40" y="1178" class="m" font-size="11.5">Team-authored requirements are treated as the source of truth; enterprise standards &amp; API guidelines as mandatory constraints. Approved deliverables are passed to later agents so IDs, estimates and dates stay consistent.</text>
+</svg>

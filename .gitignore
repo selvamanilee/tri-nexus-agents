@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*.local
+
+# build info
+tsconfig.tsbuildinfo
+
+# distributable archives (generated)
+*.zip
+
+# local embedded database (PGlite)
+.data
+/package-lock.json
+/.env.local

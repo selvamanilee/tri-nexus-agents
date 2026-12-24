@@ -1,0 +1,51 @@
+{
+  "name": "tri-nexus-agent",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:generate": "drizzle-kit generate",
+    "keys:generate": "node scripts/generate-jwt-keys.mjs",
+    "db:setup": "tsx scripts/db.ts setup",
+    "db:migrate": "tsx scripts/db.ts migrate",
+    "db:seed": "tsx scripts/db.ts seed",
+    "db:status": "tsx scripts/db.ts status",
+    "db:copy-to-postgres": "tsx scripts/copy-pglite-to-postgres.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.86",
+    "@electric-sql/pglite": "^0.5.11",
+    "@electric-sql/pglite-pgvector": "0.0.12",
+    "@electric-sql/pglite-socket": "0.2.14",
+    "ai": "latest",
+    "bcryptjs": "^3.0.3",
+    "docx": "^9.8.1",
+    "drizzle-orm": "^0.45.4",
+    "exceljs": "^4.4.0",
+    "jose": "^6.2.13",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.49.0",
+    "mammoth": "^1.13.0",
+    "marked": "^18.0.14",
+    "mermaid": "^12.0.0",
+    "next": "latest",
+    "pg": "^8.23.1",
+    "pptxgenjs": "^4.0.1",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "unpdf": "^1.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/pg": "^8.23.1",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "4.23.15",
+    "typescript": "latest"
+  }
+}

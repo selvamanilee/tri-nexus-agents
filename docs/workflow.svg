@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1200" viewBox="0 0 1280 1200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#64708a"/>
+    </marker>
+    <marker id="arb" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1f5fd6"/>
+    </marker>
+    <marker id="arg" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#1f9d5c"/>
+    </marker>
+    <style>
+      text { fill:#1f2a44; }
+      .t { fill:#0f1c3f; }
+      .m { fill:#64708a; }
+      .w { fill:#ffffff; }
+      .hd { font-weight:700; }
+      .code { font-family:'Cascadia Code', Consolas, monospace; fill:#64708a; }
+      .lane { font-weight:700; fill:#9aa6bd; letter-spacing:0.12em; }
+      .box { fill:#ffffff; stroke:#d3dae6; stroke-width:1.5; }
+      .edge { stroke:#64708a; stroke-width:1.6; fill:none; }
+      .edgeb { stroke:#1f5fd6; stroke-width:1.8; fill:none; }
+      .edgeg { stroke:#1f9d5c; stroke-width:1.8; fill:none; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="1200" fill="#f5f7fb"/>
+
+  <!-- Header -->
+  <text x="40" y="44" class="t" font-size="26" font-weight="700">Cyber Security Agent — Complete Project Workflow</text>
+  <text x="40" y="70" class="m" font-size="13.5">Next.js 16 (App Router) · Vercel AI SDK · Google Gemini   |   authorised, AI-assisted software quality &amp; security validation</text>
+
+  <!-- Phase 1: Entry -->
+  <rect x="40" y="92" width="1200" height="52" rx="10" class="box"/>
+  <text x="640" y="116" text-anchor="middle" class="t hd" font-size="14.5">Browser — Next.js App</text>
+  <text x="640" y="134" text-anchor="middle" class="code" font-size="11">app/page.tsx renders the top-bar menu · app/components/AppBar.tsx</text>
+  <path class="edge" d="M400,144 L400,182" marker-end="url(#ar)"/>
+  <path class="edge" d="M950,144 L950,182" marker-end="url(#ar)"/>
+
+  <!-- Phase 2: Menu branch -->
+  <rect x="40" y="184" width="560" height="78" rx="10" class="box"/>
+  <text x="60" y="210" class="t hd" font-size="14">Development &amp; Delivery Agent</text>
+  <text x="60" y="230" class="m" font-size="12">14 delivery agents · approve / feedback per step</text>
+  <text x="60" y="250" class="code" font-size="10.5">/api/intent · /api/ask · /api/deliverable  (see README)</text>
+
+  <rect x="660" y="184" width="580" height="78" rx="10" fill="#fff8ec" stroke="#e6b35c" stroke-width="2"/>
+  <text x="680" y="210" class="t hd" font-size="14">◆ Cyber Security Agent</text>
+  <text x="680" y="230" fill="#9a6200" font-size="12">Autonomous quality &amp; security validation</text>
+  <text x="680" y="250" class="code" font-size="10.5" fill="#9a6200">app/components/SecurityAgent.tsx</text>
+  <path class="edge" d="M950,262 L950,300" marker-end="url(#ar)"/>
+
+  <!-- Phase 3: Inputs -->
+  <rect x="40" y="302" width="1200" height="96" rx="10" class="box"/>
+  <text x="60" y="326" class="t hd" font-size="14">Start screen — what the team brings</text>
+  <text x="60" y="350" class="t" font-size="12">• Application / API / codebase (target)</text>
+  <text x="430" y="350" class="t" font-size="12">• Requirements &amp; test cases</text>
+  <text x="760" y="350" class="t" font-size="12">• OWASP / security baseline</text>
+  <text x="1040" y="350" class="t" font-size="12">• Test environment / endpoints</text>
+  <text x="60" y="374" class="m" font-size="12">+ Attach code, specs, test cases</text>
+  <text x="280" y="374" class="code" font-size="10.5">/api/extract  (PDF · DOCX · XLSX · TXT/MD/CSV)</text>
+  <text x="1040" y="374" fill="#1f5fd6" font-size="12.5" font-weight="700">Run validation ▶</text>
+  <path class="edge" d="M640,398 L640,430" marker-end="url(#ar)"/>
+
+  <!-- Phase 4: Pipeline -->
+  <text x="40" y="424" class="t hd" font-size="14">Autonomous pipeline — agents run in order, one at a time</text>
+  <text x="560" y="424" class="m" font-size="12">between every step you review the streamed report, then click <tspan fill="#1f9d5c" font-weight="700">Confirm</tspan> to run the next agent</text>
+
+  <!-- 7 step cards: x = 40 + i*174, w=156 -->
+  <g font-size="11">
+    <!-- 1 -->
+    <rect x="40" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="60" cy="460" r="10" fill="#eaf1ff"/><text x="60" y="464" text-anchor="middle" fill="#2f6ae0" font-size="11" font-weight="700">1</text>
+    <text x="80" y="464" class="t hd" font-size="11.5">Validation Plan</text>
+    <text x="52" y="486" class="m">Test catalogue +</text>
+    <text x="52" y="502" class="m">automated execution</text>
+    <!-- 2 -->
+    <rect x="214" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="234" cy="460" r="10" fill="#e3f6f6"/><text x="234" y="464" text-anchor="middle" fill="#148a8a" font-size="11" font-weight="700">2</text>
+    <text x="254" y="464" class="t hd" font-size="11.5">Functional</text>
+    <text x="226" y="486" class="m">Validation report;</text>
+    <text x="226" y="502" class="m">defects + severity</text>
+    <!-- 3 -->
+    <rect x="388" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="408" cy="460" r="10" fill="#f0ecff"/><text x="408" y="464" text-anchor="middle" fill="#6b4fd8" font-size="11" font-weight="700">3</text>
+    <text x="428" y="464" class="t hd" font-size="11.5">Regression</text>
+    <text x="400" y="486" class="m">Suite results +</text>
+    <text x="400" y="502" class="m">regressions found</text>
+    <!-- 4 -->
+    <rect x="562" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="582" cy="460" r="10" fill="#fff3dc"/><text x="582" y="464" text-anchor="middle" fill="#e08a00" font-size="11" font-weight="700">4</text>
+    <text x="602" y="464" class="t hd" font-size="11.5">Security</text>
+    <text x="574" y="486" class="m">Assessment vs</text>
+    <text x="574" y="502" class="m">OWASP baseline</text>
+    <!-- 5 -->
+    <rect x="736" y="440" width="156" height="78" rx="9" fill="#fdeef0" stroke="#e48b93" stroke-width="1.8"/>
+    <circle cx="756" cy="460" r="10" fill="#fdeaea"/><text x="756" y="464" text-anchor="middle" fill="#d9423a" font-size="11" font-weight="700">5</text>
+    <text x="776" y="464" class="t hd" font-size="11.5">Vulnerabilities</text>
+    <text x="748" y="486" fill="#b23b34">Severity-ranked</text>
+    <text x="748" y="502" fill="#b23b34">CVSS · CWE · OWASP</text>
+    <!-- 6 -->
+    <rect x="910" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="930" cy="460" r="10" fill="#e5f6ee"/><text x="930" y="464" text-anchor="middle" fill="#1f9d5c" font-size="11" font-weight="700">6</text>
+    <text x="950" y="464" class="t hd" font-size="11.5">Remediation</text>
+    <text x="922" y="486" class="m">Prioritised fixes +</text>
+    <text x="922" y="502" class="m">verification</text>
+    <!-- 7 -->
+    <rect x="1084" y="440" width="156" height="78" rx="9" class="box"/>
+    <circle cx="1104" cy="460" r="10" fill="#eaf1ff"/><text x="1104" y="464" text-anchor="middle" fill="#2f6ae0" font-size="11" font-weight="700">7</text>
+    <text x="1124" y="464" class="t hd" font-size="11.5">Dashboard</text>
+    <text x="1096" y="486" class="m">Exec summary,</text>
+    <text x="1096" y="502" class="m">Go / No-Go</text>
+  </g>
+  <!-- confirm arrows between cards -->
+  <g>
+    <path class="edgeg" d="M196,479 L214,479" marker-end="url(#arg)"/>
+    <path class="edgeg" d="M370,479 L388,479" marker-end="url(#arg)"/>
+    <path class="edgeg" d="M544,479 L562,479" marker-end="url(#arg)"/>
+    <path class="edgeg" d="M718,479 L736,479" marker-end="url(#arg)"/>
+    <path class="edgeg" d="M892,479 L910,479" marker-end="url(#arg)"/>
+    <path class="edgeg" d="M1066,479 L1084,479" marker-end="url(#arg)"/>
+  </g>
+
+  <path class="edge" d="M640,518 L640,560" marker-end="url(#ar)"/>
+  <text x="652" y="544" class="m" font-size="11.5">each step executes the same request cycle ↓</text>
+
+  <!-- Phase 5: per-agent request cycle with lanes -->
+  <rect x="40" y="562" width="1200" height="322" rx="12" fill="#fbfcfe" stroke="#c7d2e4" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="60" y="586" class="t hd" font-size="13.5">Inside each step — the request cycle (identical for all 7 agents)</text>
+
+  <!-- lane bands -->
+  <rect x="56" y="600" width="1168" height="70" rx="8" fill="#eef3fb"/>
+  <rect x="56" y="678" width="1168" height="118" rx="8" fill="#f1effa"/>
+  <rect x="56" y="804" width="1168" height="64" rx="8" fill="#fdeef0"/>
+  <text x="70" y="620" class="lane" font-size="10.5">CLIENT · BROWSER</text>
+  <text x="830" y="698" text-anchor="middle" class="lane" font-size="10.5">SERVER · NEXT.JS API ROUTES + LIB</text>
+  <text x="70" y="824" class="lane" font-size="10.5">EXTERNAL</text>
+
+  <!-- client boxes -->
+  <rect x="80" y="626" width="250" height="38" rx="8" class="box"/>
+  <text x="205" y="644" text-anchor="middle" class="t hd" font-size="12">SecurityAgent.tsx</text>
+  <text x="205" y="659" text-anchor="middle" class="code" font-size="10">start &amp; confirm-gated pipeline UI</text>
+
+  <rect x="930" y="626" width="270" height="38" rx="8" class="box"/>
+  <text x="1065" y="644" text-anchor="middle" class="t hd" font-size="12">Markdown.tsx</text>
+  <text x="1065" y="659" text-anchor="middle" class="code" font-size="10">section cards + Mermaid severity charts</text>
+
+  <!-- server boxes -->
+  <rect x="80" y="704" width="250" height="78" rx="8" class="box"/>
+  <text x="205" y="730" text-anchor="middle" class="t hd" font-size="12">app/api/validate</text>
+  <text x="205" y="746" text-anchor="middle" class="code" font-size="10">route.ts</text>
+  <text x="205" y="766" text-anchor="middle" class="m" font-size="10.5">builds system + prompt</text>
+
+  <rect x="430" y="704" width="300" height="36" rx="8" class="box"/>
+  <text x="446" y="721" class="t hd" font-size="11.5">lib/security-agents.ts</text>
+  <text x="446" y="735" class="code" font-size="9.5">agent role · shared CVSS severity · ethics rules</text>
+
+  <rect x="430" y="746" width="300" height="36" rx="8" class="box"/>
+  <text x="446" y="763" class="t hd" font-size="11.5">lib/context.ts</text>
+  <text x="446" y="777" class="code" font-size="9.5">attachments + prior confirmed reports</text>
+
+  <rect x="930" y="712" width="270" height="62" rx="8" class="box"/>
+  <text x="1065" y="736" text-anchor="middle" class="t hd" font-size="12">lib/llm.ts</text>
+  <text x="1065" y="753" text-anchor="middle" class="code" font-size="10">streamWithFallback()</text>
+  <text x="1065" y="768" text-anchor="middle" class="m" font-size="10">retries next model on 429 / 503</text>
+
+  <!-- external box -->
+  <rect x="930" y="824" width="270" height="36" rx="8" fill="#fff" stroke="#e48b93" stroke-width="1.6"/>
+  <text x="1065" y="841" text-anchor="middle" class="t hd" font-size="12">Google Gemini</text>
+  <text x="1065" y="855" text-anchor="middle" class="code" font-size="9.5">3.8-flash → 3.6-flash → 3.5-flash-lite</text>
+
+  <!-- cycle arrows -->
+  <path class="edgeb" d="M205,664 L205,704" marker-end="url(#arb)"/>
+  <text x="214" y="690" fill="#1f5fd6" font-size="10.5" font-weight="700">(1) POST /api/validate (streamed)</text>
+
+  <path class="edge" d="M330,730 L430,724" marker-end="url(#ar)"/>
+  <path class="edge" d="M330,745 L430,762" marker-end="url(#ar)"/>
+  <path class="edge" d="M730,742 L930,742" marker-end="url(#ar)"/>
+  <text x="762" y="736" class="m" font-size="10.5">assembled prompt →</text>
+
+  <path class="edge" d="M1065,774 L1065,824" marker-end="url(#ar)"/>
+  <path class="edgeb" d="M1085,824 L1085,774" marker-end="url(#arb)"/>
+  <text x="1095" y="802" fill="#1f5fd6" font-size="10" font-weight="700">(2) stream</text>
+
+  <path class="edgeb" d="M1065,712 L1065,664" marker-end="url(#arb)"/>
+  <text x="1075" y="692" fill="#1f5fd6" font-size="10.5" font-weight="700">Markdown tokens</text>
+
+  <path class="edgeg" d="M930,645 L330,645" marker-end="url(#arg)"/>
+  <text x="430" y="638" fill="#1f9d5c" font-size="11" font-weight="700">(3) you review the report → Confirm → next agent runs</text>
+
+  <!-- Phase 6: outputs -->
+  <path class="edge" d="M640,884 L640,916" marker-end="url(#ar)"/>
+  <rect x="40" y="918" width="470" height="66" rx="10" class="box"/>
+  <text x="60" y="944" class="t hd" font-size="13">Step 7 · Executive Quality Dashboard</text>
+  <text x="60" y="966" class="m" font-size="11.5">Go / No-Go · key metrics · severity pie · top-5 risks</text>
+
+  <path class="edge" d="M510,951 L556,951" marker-end="url(#ar)"/>
+  <rect x="558" y="918" width="320" height="66" rx="10" class="box"/>
+  <text x="578" y="944" class="t hd" font-size="13">Download — per report or full pack</text>
+  <text x="578" y="966" class="code" font-size="10.5">/api/export → lib/exporters.ts</text>
+
+  <path class="edge" d="M878,951 L924,951" marker-end="url(#ar)"/>
+  <rect x="926" y="918" width="314" height="66" rx="10" fill="#f7f9fc" stroke="#d3dae6" stroke-width="1.5"/>
+  <text x="1083" y="944" text-anchor="middle" class="t hd" font-size="13">Word · Excel · PowerPoint</text>
+  <text x="1083" y="966" text-anchor="middle" class="code" font-size="11">.docx   .xlsx   .pptx</text>
+
+  <rect x="40" y="996" width="1200" height="34" rx="8" fill="#eef3fb" stroke="#d3dae6" stroke-width="1"/>
+  <text x="60" y="1018" class="m" font-size="11.5">↻ Every run (all reports, statuses and edits) is saved to the browser's <tspan class="code" font-size="11">localStorage</tspan> — a page refresh does not lose work. No server database.</text>
+
+  <!-- Deliverables strip -->
+  <text x="40" y="1066" class="t hd" font-size="13.5">Deliverables produced — mapped to the challenge requirements</text>
+  <g font-size="11.5">
+    <text x="40" y="1092" fill="#1f9d5c" font-weight="700">✓</text><text x="56" y="1092" class="t">Automated validation execution</text>
+    <text x="300" y="1092" fill="#1f9d5c" font-weight="700">✓</text><text x="316" y="1092" class="t">Functional validation report</text>
+    <text x="560" y="1092" fill="#1f9d5c" font-weight="700">✓</text><text x="576" y="1092" class="t">Regression report</text>
+    <text x="800" y="1092" fill="#1f9d5c" font-weight="700">✓</text><text x="816" y="1092" class="t">Security assessment report</text>
+    <text x="40" y="1118" fill="#1f9d5c" font-weight="700">✓</text><text x="56" y="1118" class="t">Vulnerabilities with severity ranking</text>
+    <text x="300" y="1118" fill="#1f9d5c" font-weight="700">✓</text><text x="316" y="1118" class="t">Remediation recommendations</text>
+    <text x="560" y="1118" fill="#1f9d5c" font-weight="700">✓</text><text x="576" y="1118" class="t">Executive quality dashboard</text>
+    <text x="800" y="1118" fill="#64708a">Severity scale: Critical · High · Medium · Low · Info (CVSS v3.1)</text>
+  </g>
+</svg>
